@@ -4,7 +4,6 @@
 </picture>
 
 <p>
-  <a href="https://clov-portfolio.pages.dev/">🍀 포트폴리오</a> &nbsp;·&nbsp;
   <a href="https://clov04.itch.io/">🎮 itch.io</a>
 </p>
 
